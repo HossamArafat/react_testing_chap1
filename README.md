@@ -1,4 +1,4 @@
-Coumter-react-testing-jest
+Coumter-react-testing-library&jest
 
 # React + Vite
 
